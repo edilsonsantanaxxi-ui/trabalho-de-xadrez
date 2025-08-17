@@ -1,0 +1,38 @@
+#include <stdio.h>
+
+// Constantes para número de movimentos de cada peça
+const int MOVIMENTOS_BISPO = 5;
+const int MOVIMENTOS_TORRE = 5;
+const int MOVIMENTOS_RAINHA = 8;
+
+int main() {
+    int i;  // Contador de laço
+
+    // Movimento do Bispo: Diagonal Superior Direita
+    printf("Movimento do Bispo (Diagonal Superior Direita):\n");
+    for (i = 0; i < MOVIMENTOS_BISPO; i++) {
+        printf("Cima\n");
+        printf("Direita\n");
+    }
+    printf("\n");
+
+    // Movimento da Torre: Direita
+    printf("Movimento da Torre (Direita):\n");
+    i = 0;
+    while (i < MOVIMENTOS_TORRE) {
+        printf("Direita\n");
+        i++;
+    }
+    printf("\n");
+
+    // Movimento da Rainha: Esquerda
+    printf("Movimento da Rainha (Esquerda):\n");
+    i = 0;
+    do {
+        printf("Esquerda\n");
+        i++;
+    } while (i < MOVIMENTOS_RAINHA);
+    printf("\n");
+
+    return 0;
+}
